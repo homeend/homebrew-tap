@@ -5,21 +5,21 @@
 class Gg < Formula
   desc "Fast terminal git client for very large monorepos (TUI + scriptable CLI)"
   homepage "https://github.com/homeend/gigagit"
-  version "0.5.8"
+  version "0.5.9"
   license "PolyForm-Noncommercial-1.0.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/homeend/gigagit/releases/download/v0.5.8/gg_0.5.8_darwin_amd64.tar.gz"
-      sha256 "98567d00b1944e57e3e25da02f8dad296a54b76a2ccca8b60300e91f9a3ce478"
+      url "https://github.com/homeend/gigagit/releases/download/v0.5.9/gg_0.5.9_darwin_amd64.tar.gz"
+      sha256 "069d0888e7d9257d2e2cfaa4af4147f98f71ab43385359d7e356ba9a97e94df7"
 
       define_method(:install) do
         bin.install "gg"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/homeend/gigagit/releases/download/v0.5.8/gg_0.5.8_darwin_arm64.tar.gz"
-      sha256 "fe4ebbcf928c08d1dd17314ac45aafb41519eb423902cc2994fdbe71deff85d3"
+      url "https://github.com/homeend/gigagit/releases/download/v0.5.9/gg_0.5.9_darwin_arm64.tar.gz"
+      sha256 "69d8305498bbe5c82a4cc96640cbe49e12a707fb15a611033faaf9ca54261a88"
 
       define_method(:install) do
         bin.install "gg"
@@ -29,15 +29,15 @@ class Gg < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/homeend/gigagit/releases/download/v0.5.8/gg_0.5.8_linux_amd64.tar.gz"
-      sha256 "927a55a0da57f1bed22d093fcf6fb614b1fd7bb382173a3e56a693c2854da5fc"
+      url "https://github.com/homeend/gigagit/releases/download/v0.5.9/gg_0.5.9_linux_amd64.tar.gz"
+      sha256 "90eec0f87b5ee6c7868700bf5ffdc5c9e08e0942813aad8355b7b758f531cd63"
       define_method(:install) do
         bin.install "gg"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/homeend/gigagit/releases/download/v0.5.8/gg_0.5.8_linux_arm64.tar.gz"
-      sha256 "6da3d4575566187c50952159516081c0a91f642bede92ff184c71306a90dc065"
+      url "https://github.com/homeend/gigagit/releases/download/v0.5.9/gg_0.5.9_linux_arm64.tar.gz"
+      sha256 "cb1e765f06e44c4fbe49b61b7c522a20db9e2609de5ffe3fbdb9d0e10953f86c"
       define_method(:install) do
         bin.install "gg"
       end
