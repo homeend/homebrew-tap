@@ -5,21 +5,21 @@
 class Gg < Formula
   desc "Fast terminal git client for very large monorepos (TUI + scriptable CLI)"
   homepage "https://github.com/homeend/gigagit"
-  version "0.5.15"
+  version "0.5.16"
   license "PolyForm-Noncommercial-1.0.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/homeend/gigagit/releases/download/v0.5.15/gg_0.5.15_darwin_amd64.tar.gz"
-      sha256 "29240c5ebafe7afc9ec5b4383c42d17abd71889b8e520ba897f58271f154e756"
+      url "https://github.com/homeend/gigagit/releases/download/v0.5.16/gg_0.5.16_darwin_amd64.tar.gz"
+      sha256 "c3d538f77b6a373b1cf5087632bb8e98856c4b5fd9dc333258f3ba87aad995e3"
 
       define_method(:install) do
         bin.install "gg"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/homeend/gigagit/releases/download/v0.5.15/gg_0.5.15_darwin_arm64.tar.gz"
-      sha256 "bffbd7feaeb89894b537defaa8b3701c084b72665e1887a7624dd0f11e952a07"
+      url "https://github.com/homeend/gigagit/releases/download/v0.5.16/gg_0.5.16_darwin_arm64.tar.gz"
+      sha256 "3981cb8794d501ba7e449430eb850e9e30253e2310b04dc0a4042bd09d3cd6e9"
 
       define_method(:install) do
         bin.install "gg"
@@ -29,15 +29,15 @@ class Gg < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/homeend/gigagit/releases/download/v0.5.15/gg_0.5.15_linux_amd64.tar.gz"
-      sha256 "fcf0d9321a4a4e2c58de15f53f41cf6705b47399516120f054d257011a3ffca7"
+      url "https://github.com/homeend/gigagit/releases/download/v0.5.16/gg_0.5.16_linux_amd64.tar.gz"
+      sha256 "fbf346d62c04122f561d60b2a21d82926b90b3dcbebb81c5c940cb3b31658b44"
       define_method(:install) do
         bin.install "gg"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/homeend/gigagit/releases/download/v0.5.15/gg_0.5.15_linux_arm64.tar.gz"
-      sha256 "eb7ac379900709d0752138dbfdae6881420eb19f0e297c31b86434d232df2de5"
+      url "https://github.com/homeend/gigagit/releases/download/v0.5.16/gg_0.5.16_linux_arm64.tar.gz"
+      sha256 "5e0f99d2c48a27b9160750bd1397aad6cbd43dca778a1578296389170902bf0b"
       define_method(:install) do
         bin.install "gg"
       end
